@@ -1,0 +1,48 @@
+﻿BOOKS' CASTLE · WELCOME
+
+• Write anything you want. Everything you write stays encrypted inside the app.
+• Books' Castle never connects to the internet. Your writing only leaves if you choose to export it.
+• Encryption protects your files, not your screen. Any person or AI that can see your screen can read what you write.
+• When you start, you'll create a password and get a recovery code. The password can only be changed with that code. If you lose both, your writing can't be recovered, because it's encrypted.
+
+Why it exists: I made it to write with everything encrypted, and to have a different way of reading.
+
+Open source: Books' Castle is open source: anyone can read it and change it.
+
+Made by Jesús Fazza with Claude Duet · December 2026
+
+If you uninstall the app, your encrypted writing stays on your computer, in the Books' Castle data folder, in case you install it again.
+
+===============================================================================
+LICENSE (MIT)
+===============================================================================
+
+MIT License
+
+Copyright (c) 2026 Jesús Fazza
+
+Books' Castle was made by Jesús Fazza with Claude Duet.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party components bundled with the app keep their own licenses:
+PDF.js (Apache-2.0), jsPDF (MIT), Electron (MIT), and the fonts Alegreya,
+IBM Plex Mono, Pirata One and VT323 (SIL Open Font License 1.1).
+Their license files are inside app/renderer/vendor/.

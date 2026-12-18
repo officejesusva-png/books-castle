@@ -1,0 +1,48 @@
+﻿BOOKS' CASTLE · BIENVENIDA
+
+• Escribe lo que quieras. Todo lo que escribes queda cifrado dentro de la app.
+• Books' Castle no se conecta a internet. Tus textos solo salen de aquí si tú decides exportarlos.
+• El cifrado protege tus archivos, no tu pantalla. Cualquier persona o IA que pueda ver tu pantalla verá lo que escribes.
+• Al empezar crearás una contraseña y recibirás un código de recuperación. La contraseña solo se puede cambiar con ese código. Si pierdes los dos, tus textos no se pueden recuperar, porque están cifrados.
+
+Por qué existe: La hice para escribir con todo cifrado y para tener otra forma de leer.
+
+Código abierto: Books' Castle es de código abierto: cualquiera puede revisarlo y modificarlo.
+
+Hecha por Jesús Fazza con Claude Duet · diciembre de 2026
+
+Si desinstalas la app, tus escritos cifrados se quedan en tu computador, en la carpeta de datos de Books' Castle, por si la vuelves a instalar.
+
+===============================================================================
+LICENCIA (MIT, en inglés, que es el texto oficial)
+===============================================================================
+
+MIT License
+
+Copyright (c) 2026 Jesús Fazza
+
+Books' Castle was made by Jesús Fazza with Claude Duet.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party components bundled with the app keep their own licenses:
+PDF.js (Apache-2.0), jsPDF (MIT), Electron (MIT), and the fonts Alegreya,
+IBM Plex Mono, Pirata One and VT323 (SIL Open Font License 1.1).
+Their license files are inside app/renderer/vendor/.

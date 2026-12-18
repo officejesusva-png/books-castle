@@ -1,0 +1,72 @@
+{
+  "name": "books-castle",
+  "productName": "Books' Castle",
+  "version": "1.0.0",
+  "description": "Books' Castle: escribe con todo cifrado, sin internet / write with everything encrypted, offline.",
+  "author": "Jesús Fazza",
+  "license": "MIT",
+  "main": "app/main.js",
+  "private": true,
+  "scripts": {
+    "port": "node tools/port.js",
+    "vendor": "node tools/vendor.js",
+    "test": "node --test test/vault.test.js",
+    "start": "electron .",
+    "dist": "node tools/build-win.js",
+    "e2e": "sh test/e2e.sh"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/pirata-one": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
+    "dictionary-en": "^4.0.0",
+    "dictionary-es": "^4.0.0",
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.24.0",
+    "jspdf": "2.5.1",
+    "nspell": "^2.1.5",
+    "pdfjs-dist": "3.11.174",
+    "resedit": "^2.0.3"
+  },
+  "build": {
+    "appId": "com.jesusfazza.bookscastle",
+    "productName": "Books' Castle",
+    "copyright": "Copyright © 2026 Jesús Fazza",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "app/**/*",
+      "LICENSE",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "app/main.js"
+    },
+    "asar": true,
+    "electronLanguages": [
+      "es",
+      "es-419",
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "BooksCastle",
+      "signAndEditExecutable": false
+    },
+    "asarUnpack": [
+      "app/icons/**"
+    ]
+  }
+}
